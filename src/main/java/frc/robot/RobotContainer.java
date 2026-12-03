@@ -318,8 +318,6 @@ public class RobotContainer {
     controller.leftTrigger().onTrue(RobotCommands.outtake(rollers));
     controller.leftTrigger().onFalse(RobotCommands.stopIntake(rollers));
     // test and adjust!!
-    controller.rightBumper().onTrue(RobotCommands.pivotForwardL1(pivot));
-    controller.rightBumper().onFalse(RobotCommands.pivotForwardL2(pivot));
     controller.leftBumper().onFalse(RobotCommands.pivotForwardL1(pivot));
     controller.leftBumper().onTrue(RobotCommands.pivotForwardL2(pivot));
 
