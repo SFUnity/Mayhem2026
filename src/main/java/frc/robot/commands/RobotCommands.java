@@ -1,5 +1,6 @@
 package frc.robot.commands;
 
+import static edu.wpi.first.wpilibj2.command.Commands.run;
 import static edu.wpi.first.wpilibj2.command.Commands.runOnce;
 
 import edu.wpi.first.wpilibj2.command.Command;
@@ -10,7 +11,7 @@ import frc.robot.subsystems.rollers.Rollers.RollersState;
 
 public class RobotCommands {
   public static Command intake(Rollers rollers, Pivot pivot) {
-    return runOnce(() -> pivot.setState(PivotState.F_DOWN), pivot).andThen(() -> rollers.setState(RollersState.INTAKE), rollers);
+    return run(() -> pivot.setState(PivotState.F_DOWN), pivot).until(() -> pivot.atGoal()).andThen(() -> rollers.setState(RollersState.INTAKE), rollers);
   }
 
   public static Command stopIntake(Rollers rollers) {
@@ -18,7 +19,7 @@ public class RobotCommands {
   }
 
   public static Command outtake(Rollers rollers, Pivot pivot) {
-    return runOnce(() -> pivot.setState(PivotState.F_L1), pivot).andThen(() -> rollers.setState(RollersState.OUTTAKE), rollers);
+    return run(() -> pivot.setState(PivotState.F_L1), pivot).until(() -> pivot.atGoal()).andThen(() -> rollers.setState(RollersState.OUTTAKE), rollers);
   }
 
   public static Command pivotForwardL1(Pivot pivot) {

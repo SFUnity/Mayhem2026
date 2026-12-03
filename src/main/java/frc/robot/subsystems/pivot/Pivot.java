@@ -49,4 +49,8 @@ public class Pivot extends SubsystemBase {
   public PivotState getState() {
     return state;
   }
+
+  public boolean atGoal(){
+    return (Math.abs(inputs.pivotDegrees - this.state.getAngle()) < 0.1);
+  }
 }
