@@ -95,7 +95,7 @@ public class Autos {
   public Command getAutonomousCommand() {
     return isChoreoAuto ? chooser.selectedCommandScheduler() : nonChoreoChooser.get();
   }
-  
+
   // public AutoRoutine LowerStartGrabCubeAndBalance() {
   //   AutoRoutine routine = factory.newRoutine("LowerStartGrabCubeAndBalance");
   //   AutoTrajectory LowerStartGrabCubeAndBalance =
@@ -104,7 +104,8 @@ public class Autos {
   //       .active()
   //       .onTrue(
   //           Commands.sequence(
-  //               LowerStartGrabCubeAndBalance.resetOdometry(), LowerStartGrabCubeAndBalance.cmd()));
+  //               LowerStartGrabCubeAndBalance.resetOdometry(),
+  // LowerStartGrabCubeAndBalance.cmd()));
   //   return routine;
   // }
 
@@ -116,7 +117,8 @@ public class Autos {
   //       .active()
   //       .onTrue(
   //           Commands.sequence(
-  //               LowerStartGrabCubeAndBalance.resetOdometry(), LowerStartGrabCubeAndBalance.cmd()));
+  //               LowerStartGrabCubeAndBalance.resetOdometry(),
+  // LowerStartGrabCubeAndBalance.cmd()));
   //   return routine;
   // }
 
