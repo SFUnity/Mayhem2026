@@ -72,7 +72,7 @@ public class DriveConstants {
 
   public static final int frontLeftDriveCanId = 23;
   public static final int frontRightDriveCanId = 21; // It's in PDH port 1
-  public static final int backLeftDriveCanId = 23;
+  public static final int backLeftDriveCanId = 24;
   public static final int backRightDriveCanId = 22;
 
   public static final int frontLeftTurnCanId = 41;
