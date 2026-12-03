@@ -313,8 +313,8 @@ public class RobotContainer {
 
     // Switch to X pattern when X button is pressed
     controller.x().onTrue(Commands.runOnce(drive::stopWithX, drive));
-    controller.rightTrigger().onTrue(RobotCommands.intake(rollers));
-      pivot.setState(Pivot.PivotState.F_DOWN);
+    controller.rightTrigger().onTrue(RobotCommands.intake(rollers, pivot));
+
     controller.rightTrigger().onFalse(RobotCommands.stopIntake(rollers));
     controller.leftTrigger().onTrue(RobotCommands.outtake(rollers, pivot));
     controller.leftTrigger().onFalse(RobotCommands.stopIntake(rollers));
