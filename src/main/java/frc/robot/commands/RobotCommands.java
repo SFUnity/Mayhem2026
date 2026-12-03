@@ -17,16 +17,8 @@ public class RobotCommands {
     return runOnce(() -> rollers.setState(RollersState.STOP), rollers);
   }
 
-  public static Command outtake(Rollers rollers) {
-    return runOnce(() -> rollers.setState(RollersState.OUTTAKE), rollers);
-  }
-
-  public static Command pivotBackwardL1(Pivot pivot) {
-    return runOnce(() -> pivot.setState(PivotState.B_L1), pivot);
-  }
-
-  public static Command pivotBackwardL2(Pivot pivot) {
-    return runOnce(() -> pivot.setState(PivotState.B_L2), pivot);
+  public static Command outtake(Rollers rollers, Pivot pivot) {
+    return runOnce(() -> pivot.setState(PivotState.F_L1), pivot).andThen(() -> rollers.setState(RollersState.OUTTAKE), rollers);
   }
 
   public static Command pivotForwardL1(Pivot pivot) {

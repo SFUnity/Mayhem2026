@@ -315,7 +315,7 @@ public class RobotContainer {
     controller.x().onTrue(Commands.runOnce(drive::stopWithX, drive));
     controller.rightTrigger().onTrue(RobotCommands.intake(rollers));
     controller.rightTrigger().onFalse(RobotCommands.stopIntake(rollers));
-    controller.leftTrigger().onTrue(RobotCommands.outtake(rollers));
+    controller.leftTrigger().onTrue(RobotCommands.outtake(rollers, pivot));
     controller.leftTrigger().onFalse(RobotCommands.stopIntake(rollers));
     // test and adjust!!
     controller.rightBumper().onTrue(RobotCommands.pivotForwardL1(pivot));
